@@ -119,7 +119,7 @@ const About = () => {
             hover:scale-105 hover:shadow-[0_0_30px_rgba(34,197,94,0.6)]
             transition-all duration-300"
           >
-            Join GYMFIT Today
+            Join BahubaliNext Today
           </button>
           </NavLink>
         </motion.div>
