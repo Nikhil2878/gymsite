@@ -47,7 +47,7 @@ const About = () => {
           className="text-center mb-16"
         >
           <h1 className="text-4xl md:text-5xl font-extrabold">
-            About <span className="text-primary">GYMFIT</span>
+            About <span className="text-primary">Bahubali Next</span>
           </h1>
           <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
             More than a gym — a place where strength, discipline, and confidence are built.
@@ -68,7 +68,7 @@ const About = () => {
             </h2>
 
             <p className="text-gray-400 leading-relaxed mb-6">
-              At <span className="text-white font-semibold">GYMFIT</span>, we believe fitness is not
+              At <span className="text-white font-semibold">Bahubali Next</span>, we believe fitness is not
               just about lifting weights — it’s about building a healthy lifestyle.
               Whether you are a beginner or an experienced athlete, our gym is designed
               to help you achieve your goals.
@@ -112,19 +112,22 @@ const About = () => {
           <p className="text-gray-400 mb-6">
             Ready to start your fitness journey?
           </p>
-          <NavLink to="/contact">
+         
+        </motion.div>
+
+      </div>
+      <div className="w-full flex justify-center">
+       <NavLink to="/contact">
           <button
             className="px-10 py-3 rounded-full font-semibold text-black
             bg-gradient-to-r from-green-500 to-emerald-600
             hover:scale-105 hover:shadow-[0_0_30px_rgba(34,197,94,0.6)]
-            transition-all duration-300"
+            transition-all duration-300 hover:cursor-pointer"
           >
-            Join BahubaliNext Today
+            Join Bahubali Next Today
           </button>
           </NavLink>
-        </motion.div>
-
-      </div>
+          </div>
     </section>
   );
 };

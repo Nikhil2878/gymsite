@@ -49,9 +49,9 @@ const Contact = () => {
           >
             <Phone className="mx-auto mb-4 text-primary text-white" size={32} />
             <h3 className="font-semibold text-lg mb-2 text-white">Call Us</h3>
-            <p className="text-gray-400">+91 98765 43210</p>
+            <p className="text-gray-400">+91 9575273178</p>
             <a
-              href="tel:+919876543210"
+              href="tel:+919575273178"
               className="mt-4 inline-block px-6 py-2 rounded-full font-semibold
               bg-gradient-to-r from-green-500 to-emerald-600 text-black
               hover:shadow-[0_0_25px_rgba(34,197,94,0.6)] transition"
@@ -127,7 +127,7 @@ const Contact = () => {
           >
             <Mail className="mx-auto mb-4 text-primary" size={32} />
             <h3 className="font-semibold text-lg mb-2">Email</h3>
-            <p className="text-gray-400">gymfit@email.com</p>
+            <p className="text-gray-400">bahubalinext@email.com</p>
             <a
               href="mailto:gymfit@email.com"
               className="mt-4 inline-block px-6 py-2 rounded-full font-semibold
@@ -169,7 +169,7 @@ const Contact = () => {
           </h3>
           <div className="flex flex-col sm:flex-row justify-center gap-6">
             <a
-              href="tel:+919876543210"
+              href="tel:+919575273178"
               className="px-8 py-3 rounded-full font-semibold text-black
               bg-gradient-to-r from-green-500 to-emerald-600
               hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] transition"
@@ -177,7 +177,7 @@ const Contact = () => {
               Call Now
             </a>
             <a
-              href="https://wa.me/919876543210"
+              href="https://wa.me/919575273178"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 rounded-full font-semibold text-black

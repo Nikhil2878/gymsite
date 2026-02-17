@@ -4,9 +4,9 @@ import { NavLink, useNavigate } from "react-router-dom";
 const menuItems = [
   { name: "Home", path: "/" },
   { name: "Plans", path: "/plans" },
-  { name: "Contact", path: "/contact" },
-  { name: "About", path: "/about" },
   { name: "Gallery", path: "/gallery" },
+  { name: "About", path: "/about" },
+  { name: "Contact", path: "/contact" },
 ];
 
 const Navbar = () => {
@@ -20,9 +20,10 @@ const Navbar = () => {
         {/* Logo */}
         <h1
           onClick={() => navigate("/")}
-          className="text-2xl font-extrabold tracking-wide text-primary cursor-pointer text-white"
+          className="text-2xl font-extrabold tracking-wide cursor-pointer"
         >
-          Bahubali<span className="text-white"> Next</span>
+          <span className="text-white">Bahubali</span>
+          <span className="text-white"> Next</span>
         </h1>
 
         {/* Desktop Menu */}
@@ -32,41 +33,41 @@ const Navbar = () => {
               key={item.name}
               to={item.path}
               className={({ isActive }) =>
-                `relative transition ${
+                `group relative transition
+                ${
                   isActive
                     ? "text-white"
                     : "text-gray-400 hover:text-white"
                 }`
               }
             >
-              {({ isActive }) => (
-                <>
-                  {item.name}
-                  <span
-                    className={`absolute left-0 -bottom-1 h-[2px] bg-primary transition-all duration-300
-                      ${isActive ? "w-full" : "w-0 group-hover:w-full"}`}
-                  />
-                </>
-              )}
+              {item.name}
+              <span
+                className={`absolute left-0 -bottom-1 h-[2px] bg-primary transition-all duration-300
+                group-hover:w-full ${
+                  ({ isActive }) => (isActive ? "w-full" : "w-0")
+                }`}
+              />
             </NavLink>
           ))}
         </ul>
 
-        {/* JOIN NOW CTA */}
+        {/* JOIN NOW (Desktop CTA) */}
         <NavLink
-          to="/plans"
+          to="/contact"
           className={({ isActive }) =>
-            `hidden md:block px-6 py-2 rounded-full font-semibold transition-all duration-300
+            `hidden md:inline-flex items-center justify-center
+            px-7 py-2.5 rounded-full font-semibold
+            transition-all duration-300
             ${
               isActive
-                ? "bg-primary text-black shadow-[0_0_30px_rgba(34,197,94,0.6)]"
-                : "bg-primary/90 text-black hover:scale-105 hover:shadow-[0_0_25px_rgba(34,197,94,0.5)]"
+                ? "bg-gradient-to-r from-green-400 to-emerald-600 text-black shadow-[0_0_35px_rgba(34,197,94,0.7)] ring-2 ring-green-400/40"
+                : "bg-gradient-to-r from-green-500 to-emerald-600 text-black hover:scale-105 hover:shadow-[0_0_30px_rgba(34,197,94,0.6)]"
             }`
           }
         >
           Join Now
         </NavLink>
-        
 
         {/* Mobile Menu Button */}
         <button
@@ -81,24 +82,38 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden bg-black/95 backdrop-blur overflow-hidden transition-all duration-500
-          ${open ? "max-h-72 opacity-100" : "max-h-0 opacity-0"}`}
+        className={`md:hidden bg-black/95 backdrop-blur transition-all duration-500
+        ${open ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"} overflow-hidden`}
       >
-        <ul className="flex flex-col items-center gap-8 py-8 text-lg">
+        <ul className="flex flex-col items-center gap-6 py-8 text-lg">
           {menuItems.map((item) => (
             <NavLink
               key={item.name}
               to={item.path}
               onClick={() => setOpen(false)}
               className={({ isActive }) =>
-                isActive
-                  ? "text-primary"
-                  : "text-gray-300 hover:text-primary"
+                `transition font-medium
+                ${
+                  isActive
+                    ? "text-white scale-105"
+                    : "text-gray-300 hover:text-primary"
+                }`
               }
             >
               {item.name}
             </NavLink>
           ))}
+
+          {/* Mobile Join Now */}
+          <NavLink
+            to="/contact"
+            onClick={() => setOpen(false)}
+            className="mt-4 px-10 py-3 rounded-full font-semibold
+            bg-gradient-to-r from-green-500 to-emerald-600 text-black
+            shadow-[0_0_30px_rgba(34,197,94,0.6)]"
+          >
+            Join Now
+          </NavLink>
         </ul>
       </div>
     </nav>

@@ -23,6 +23,14 @@ const WhatsappFloat = () => {
       >
         <FaWhatsapp size={30} className="text-black" />
       </div>
+      {/* Tooltip */}
+      <span
+        className="absolute right-16 top-1/2 -translate-y-1/2
+        bg-black text-white text-sm px-3 py-1 rounded
+        opacity-0 group-hover:opacity-100 transition whitespace-nowrap"
+      >
+      Whatsapp Connect
+      </span>
     </a>
   );
 };

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Facebook, Instagram, MessageCircle } from "lucide-react";
+import { Facebook, Instagram,MessageCircleMore, Youtube } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -69,8 +69,8 @@ const Footer = () => {
             Contact
           </h3>
           <ul className="space-y-3 text-gray-400 text-sm">
-            <li>📞 +91 98765 43210</li>
-            <li>📧 gymfit@email.com</li>
+            <li>📞 +91 95752 73178</li>
+            <li>📧 bahubalinext@email.com</li>
             <li>📍 Gwalior, Madhya Pradesh</li>
           </ul>
         </motion.div>
@@ -90,7 +90,9 @@ const Footer = () => {
             {[
               { icon: <Facebook />, label: "Facebook" },
               { icon: <Instagram />, label: "Instagram" },
-              { icon: <MessageCircle />, label: "WhatsApp" },
+              { icon: <MessageCircleMore />, label: "WhatsApp" },
+              { icon: <Youtube />, label: "Youtube" },
+              
             ].map((social) => (
               <a
                 key={social.label}
@@ -114,7 +116,7 @@ const Footer = () => {
 
       {/* Bottom Bar */}
       <div className="relative z-10 border-t border-white/10 text-center py-5 text-gray-500 text-sm">
-        © {new Date().getFullYear()} Bahubali Next Fitness Gym. All rights reserved.
+        © {new Date().getFullYear()} Bahubali Next Fitness Gym  (Website Developed By Nikhil Rawat). All rights reserved.
       </div>
     </footer>
   );
